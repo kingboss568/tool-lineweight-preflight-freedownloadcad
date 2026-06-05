@@ -1,0 +1,45 @@
+Lineweight Preflight
+
+Lineweight Preflight is a practical cad studio workspace for interior detailer teams who need a working tool, reference pages, exportable notes, and SEO-ready guidance in one static site.
+
+Key sections:
+- https://lineweight.freedownloadcad.com/
+- https://lineweight.freedownloadcad.com/tool/
+- https://lineweight.freedownloadcad.com/workspace/
+- https://lineweight.freedownloadcad.com/reports/
+- https://lineweight.freedownloadcad.com/guides/
+- https://lineweight.freedownloadcad.com/library/
+- https://lineweight.freedownloadcad.com/templates/
+- https://lineweight.freedownloadcad.com/compare/
+- https://lineweight.freedownloadcad.com/checklists/
+- https://lineweight.freedownloadcad.com/integrations/
+- https://lineweight.freedownloadcad.com/settings/
+- https://lineweight.freedownloadcad.com/plans/
+- https://lineweight.freedownloadcad.com/faq/
+- https://lineweight.freedownloadcad.com/privacy/
+- https://lineweight.freedownloadcad.com/about/
+- https://lineweight.freedownloadcad.com/guides/preflight-a-dwg-package-1/
+- https://lineweight.freedownloadcad.com/guides/standardize-a-drawing-set-2/
+- https://lineweight.freedownloadcad.com/guides/prepare-a-client-handoff-3/
+- https://lineweight.freedownloadcad.com/guides/audit-a-template-4/
+- https://lineweight.freedownloadcad.com/guides/compare-block-options-5/
+- https://lineweight.freedownloadcad.com/guides/document-drawing-assumptions-6/
+- https://lineweight.freedownloadcad.com/guides/preflight-a-dwg-package-7/
+- https://lineweight.freedownloadcad.com/guides/standardize-a-drawing-set-8/
+- https://lineweight.freedownloadcad.com/guides/prepare-a-client-handoff-9/
+- https://lineweight.freedownloadcad.com/guides/audit-a-template-10/
+- https://lineweight.freedownloadcad.com/guides/compare-block-options-11/
+- https://lineweight.freedownloadcad.com/guides/document-drawing-assumptions-12/
+- https://lineweight.freedownloadcad.com/guides/preflight-a-dwg-package-13/
+- https://lineweight.freedownloadcad.com/guides/standardize-a-drawing-set-14/
+- https://lineweight.freedownloadcad.com/guides/prepare-a-client-handoff-15/
+- https://lineweight.freedownloadcad.com/guides/audit-a-template-16/
+- https://lineweight.freedownloadcad.com/guides/compare-block-options-17/
+- https://lineweight.freedownloadcad.com/guides/document-drawing-assumptions-18/
+- https://lineweight.freedownloadcad.com/guides/preflight-a-dwg-package-19/
+- https://lineweight.freedownloadcad.com/guides/standardize-a-drawing-set-20/
+- https://lineweight.freedownloadcad.com/guides/prepare-a-client-handoff-21/
+- https://lineweight.freedownloadcad.com/guides/audit-a-template-22/
+- https://lineweight.freedownloadcad.com/guides/compare-block-options-23/
+- https://lineweight.freedownloadcad.com/guides/document-drawing-assumptions-24/
+- https://lineweight.freedownloadcad.com/guides/preflight-a-dwg-package-25/
